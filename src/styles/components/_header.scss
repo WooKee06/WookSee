@@ -1,0 +1,97 @@
+header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: rgba(0, 0, 0, 0.2);
+	backdrop-filter: blur(17px);
+	border-radius: 12px;
+	padding: 5px 20px;
+	width: 85%;
+	margin: 20px auto;
+	position: sticky;
+	top: 20px;
+	z-index: 9;
+	nav {
+		ul {
+			display: flex;
+			align-items: center;
+			gap: 40px;
+
+			list-style-type: none;
+			padding: 0;
+			margin: 0;
+
+			@media screen and (max-width: 1024px) {
+				gap: 20px;
+			}
+
+			li {
+				transition: all 0.3s ease-in-out;
+				cursor: pointer;
+
+				&:hover {
+					transform: translateY(-3px);
+				}
+				a {
+					color: #fff;
+					font-weight: 400;
+					font-size: 14px;
+					text-decoration: none;
+				}
+			}
+		}
+
+		@media screen and (max-width: 768px) {
+			display: none;
+		}
+	}
+
+	.logo {
+		font-weight: 600;
+		font-size: 35px;
+		line-height: 66px;
+		background: radial-gradient(
+			62.5% 335.18% at 87.5% 50%,
+			#ff2c78 0%,
+			#dca4ff 100%
+		);
+		-webkit-background-clip: text;
+		-webkit-text-fill-color: transparent;
+		background-clip: text;
+		text-fill-color: transparent;
+
+		@media screen and (max-width: 768px) {
+			font-size: 25px;
+		}
+
+		@media screen and (max-width: 554px) {
+			line-height: 55px;
+		}
+	}
+
+	> div {
+		display: flex;
+		align-items: center;
+		gap: 20px;
+
+		@media screen and (max-width: 1024px) {
+			gap: 10px;
+		}
+
+		@media screen and (max-width: 554px) {
+			display: none;
+		}
+	}
+
+	button {
+		background: none;
+		border: none;
+
+		transition: all 0.3s ease-in-out;
+		cursor: pointer;
+
+		&:hover {
+			transform: translateY(-3px);
+		}
+	}
+}

@@ -1,0 +1,126 @@
+.catalog {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	.catalog-list {
+		display: grid;
+		grid-template-columns: repeat(7, 1fr);
+		gap: 20px;
+		div {
+			display: flex;
+			flex-direction: column;
+			gap: 5px;
+			position: relative;
+
+			> div {
+				border: 1px solid rgba(49, 49, 49, 0.3);
+				border-radius: 12px;
+
+				width: 100%;
+				height: 300px;
+
+				background-size: cover;
+				background-repeat: no-repeat;
+
+				transition: all 0.3s ease-in-out;
+				cursor: pointer;
+
+				&:hover {
+					transform: translateY(-5px);
+
+					> span {
+						bottom: -100px;
+					}
+				}
+			}
+
+			h2 {
+				margin: 0;
+				font-size: 18px;
+			}
+
+			.like {
+				background: none;
+				border: none;
+				outline: none;
+				cursor: pointer;
+				position: absolute;
+				top: 10px;
+				right: 10px;
+				z-index: 3;
+
+				width: 30px;
+				height: 30px;
+				border-radius: 10px;
+				background: rgb(26 26 26 / 41%);
+				backdrop-filter: blur(17px);
+
+				display: flex;
+				align-items: center;
+				justify-content: center;
+
+				transition: all 0.2s ease-in-out;
+				opacity: 0.7;
+
+				&:hover {
+					transform: scale(1.1);
+					transform: translateY(-2px);
+
+					opacity: 1;
+				}
+			}
+
+			span {
+				font-style: normal;
+				font-weight: 400;
+				font-size: 14px;
+				line-height: 22px;
+				color: #9e9e9e;
+			}
+		}
+	}
+	.catalog-title {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		h2 {
+			margin: 0;
+		}
+		.categories {
+			display: flex;
+			align-items: center;
+			flex-direction: row;
+			list-style-type: none;
+			margin: 0;
+			padding: 0;
+
+			> li {
+				padding: 12px;
+				border-radius: 10px;
+				cursor: pointer;
+				background-color: rgba(49, 49, 49, 0.3);
+				transition: all 0.3s ease-in-out;
+				opacity: 0.6;
+				&:hover {
+					opacity: 0.8;
+					transform: translateY(-4px);
+				}
+
+				&.active {
+					opacity: 1;
+					transform: translateY(-4px);
+				}
+			}
+		}
+	}
+	.catalog-body {
+		display: flex;
+		flex-direction: column;
+		gap: 20px;
+	}
+}
+
+.wrapper {
+	width: 85%;
+	margin: 50px auto;
+}

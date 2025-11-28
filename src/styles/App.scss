@@ -1,0 +1,9 @@
+@use 'swiper/css';
+@use 'swiper/css/navigation';
+@use 'swiper/css/pagination';
+@use './base/reset';
+@use './base/variables';
+@use './base/global';
+@use './mixins/mixins';
+@use './ui/Search';
+@use './components/header';
